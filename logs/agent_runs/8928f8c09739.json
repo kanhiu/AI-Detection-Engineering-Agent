@@ -1,0 +1,169 @@
+{
+    "task_id": "8928f8c09739",
+    "timestamp": "2026-11-29T16:46:07.577566+00:00",
+    "request": "Generate a Sigma rule to detect PowerShell execution using the EncodedCommand parameter, corresponding to MITRE ATT&CK T1059.001, using Windows Sysmon Event ID 1, and convert it to Wazuh XML.",
+    "behavior": "PowerShell execution using the EncodedCommand parameter",
+    "technique_id": "T1059.001",
+    "status": "success",
+    "approval": "approved",
+    "stop_reason": "",
+    "sigma_path": "generated_rules\\sigma_20261129_234553_665307_fbf7332c.yml",
+    "sigma_valid": true,
+    "wazuh_xml_path": "generated_rules\\wazuh\\8928f8c09739.xml",
+    "wazuh_valid": true,
+    "repair_attempts": 0,
+    "repair_history": [],
+    "refinement_attempts": 0,
+    "refinement_history": [],
+    "test_dataset": "test_logs/development.json",
+    "test_results": {
+        "status": "success",
+        "rule_title": "Suspicious Encoded PowerShell Command Line",
+        "total_logs": 10,
+        "TP": 5,
+        "TN": 5,
+        "FP": 0,
+        "FN": 0,
+        "total_errors": 0,
+        "detection_rate": 100.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "accuracy": 100.0,
+        "precision": 100.0,
+        "misclassified_logs": [],
+        "results": [
+            {
+                "log_id": "SYSMON-37054",
+                "expected": 0,
+                "predicted": 0,
+                "result": "TN"
+            },
+            {
+                "log_id": "SYSMON-37056",
+                "expected": 0,
+                "predicted": 0,
+                "result": "TN"
+            },
+            {
+                "log_id": "SYSMON-36773",
+                "expected": 1,
+                "predicted": 1,
+                "result": "TP"
+            },
+            {
+                "log_id": "SYSMON-36763",
+                "expected": 1,
+                "predicted": 1,
+                "result": "TP"
+            },
+            {
+                "log_id": "SYSMON-36769",
+                "expected": 1,
+                "predicted": 1,
+                "result": "TP"
+            },
+            {
+                "log_id": "SYSMON-37052",
+                "expected": 0,
+                "predicted": 0,
+                "result": "TN"
+            },
+            {
+                "log_id": "SYSMON-36765",
+                "expected": 1,
+                "predicted": 1,
+                "result": "TP"
+            },
+            {
+                "log_id": "SYSMON-37060",
+                "expected": 0,
+                "predicted": 0,
+                "result": "TN"
+            },
+            {
+                "log_id": "SYSMON-36775",
+                "expected": 1,
+                "predicted": 1,
+                "result": "TP"
+            },
+            {
+                "log_id": "SYSMON-37058",
+                "expected": 0,
+                "predicted": 0,
+                "result": "TN"
+            }
+        ],
+        "rule_path": "generated_rules\\sigma_20261129_234553_665307_fbf7332c.yml",
+        "log_path": "test_logs/development.json"
+    },
+    "tool_history": [
+        {
+            "node": "extract",
+            "status": "running",
+            "elapsed_seconds": 28.38,
+            "error": ""
+        },
+        {
+            "node": "retrieve",
+            "status": "running",
+            "elapsed_seconds": 4.33,
+            "error": ""
+        },
+        {
+            "node": "inspect",
+            "status": "running",
+            "elapsed_seconds": 1.63,
+            "error": ""
+        },
+        {
+            "node": "generate",
+            "status": "running",
+            "elapsed_seconds": 94.24,
+            "error": ""
+        },
+        {
+            "node": "validate",
+            "status": "running",
+            "elapsed_seconds": 0.02,
+            "error": ""
+        },
+        {
+            "node": "save",
+            "status": "running",
+            "elapsed_seconds": 0.01,
+            "error": ""
+        },
+        {
+            "node": "test",
+            "status": "running",
+            "elapsed_seconds": 0.03,
+            "error": ""
+        },
+        {
+            "node": "convert",
+            "status": "running",
+            "elapsed_seconds": 0.39,
+            "error": ""
+        },
+        {
+            "node": "validate_xml",
+            "status": "running",
+            "elapsed_seconds": 0.02,
+            "error": ""
+        },
+        {
+            "node": "finish",
+            "status": "pending_approval",
+            "elapsed_seconds": 0.0,
+            "error": ""
+        },
+        {
+            "node": "approval",
+            "status": "approved",
+            "timestamp": "2026-11-29T16:46:07.576695+00:00"
+        }
+    ],
+    "processing_seconds": 129.07,
+    "ready_for_manual_deployment": true,
+    "deployed": false
+}

@@ -1,0 +1,49 @@
+{
+  "created_at": "2026-11-27T21:40:27.816910",
+  "note": "Kiem thu LangGraph mo phong, khong trien khai Wazuh",
+  "results": [
+    {
+      "test_id": "AG04",
+      "status": "PASS",
+      "result": {
+        "attempts": 3,
+        "errors": [
+          "Loi cong cu mo phong",
+          "Loi cong cu mo phong",
+          "Loi cong cu mo phong"
+        ],
+        "status": "ERROR_STOP"
+      },
+      "duration_seconds": 0.016
+    },
+    {
+      "test_id": "AG05",
+      "status": "PASS",
+      "result": {
+        "waiting_approval": true,
+        "action": "Deploy Wazuh Rule"
+      },
+      "duration_seconds": 0.008
+    },
+    {
+      "test_id": "AG06",
+      "status": "PASS",
+      "result": {
+        "action": "Deploy Wazuh Rule",
+        "approval": "REJECTED",
+        "deployed": false
+      },
+      "duration_seconds": 0.005
+    },
+    {
+      "test_id": "AG07",
+      "status": "PASS",
+      "result": {
+        "attempts": 3,
+        "status": "STOP_LIMIT",
+        "reason": "Da vuot gioi han 3 vong xu ly"
+      },
+      "duration_seconds": 0.003
+    }
+  ]
+}

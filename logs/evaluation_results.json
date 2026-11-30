@@ -1,0 +1,80 @@
+{
+    "status": "success",
+    "rule_title": "Suspicious Encoded PowerShell Command Line",
+    "total_logs": 10,
+    "TP": 5,
+    "TN": 5,
+    "FP": 0,
+    "FN": 0,
+    "total_errors": 0,
+    "detection_rate": 100.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "misclassified_logs": [],
+    "results": [
+        {
+            "log_id": "SYSMON-37050",
+            "expected": 0,
+            "predicted": 0,
+            "result": "TN"
+        },
+        {
+            "log_id": "SYSMON-37062",
+            "expected": 0,
+            "predicted": 0,
+            "result": "TN"
+        },
+        {
+            "log_id": "SYSMON-36759",
+            "expected": 1,
+            "predicted": 1,
+            "result": "TP"
+        },
+        {
+            "log_id": "SYSMON-36771",
+            "expected": 1,
+            "predicted": 1,
+            "result": "TP"
+        },
+        {
+            "log_id": "SYSMON-36767",
+            "expected": 1,
+            "predicted": 1,
+            "result": "TP"
+        },
+        {
+            "log_id": "SYSMON-37068",
+            "expected": 0,
+            "predicted": 0,
+            "result": "TN"
+        },
+        {
+            "log_id": "SYSMON-36777",
+            "expected": 1,
+            "predicted": 1,
+            "result": "TP"
+        },
+        {
+            "log_id": "SYSMON-36761",
+            "expected": 1,
+            "predicted": 1,
+            "result": "TP"
+        },
+        {
+            "log_id": "SYSMON-37066",
+            "expected": 0,
+            "predicted": 0,
+            "result": "TN"
+        },
+        {
+            "log_id": "SYSMON-37064",
+            "expected": 0,
+            "predicted": 0,
+            "result": "TN"
+        }
+    ],
+    "rule_path": "generated_rules/sigma_20261129_234553_665307_fbf7332c.yml",
+    "log_path": "test_logs/evaluation.json"
+}

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<group name="ai_detection,windows,sysmon,">
+  <rule id="100500" level="10">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.system.eventID" type="pcre2">^1$</field>
+    <field name="win.eventdata.image" type="pcre2">(?i)(?:\\powershell\.exe$|\\pwsh\.exe$)</field>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)(?:\-EncodedCommand|\-enc\ )</field>
+    <description>Suspicious PowerShell Encoded Command</description>
+    <mitre>
+      <id>T1059.001</id>
+    </mitre>
+  </rule>
+</group>

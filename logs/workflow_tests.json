@@ -1,0 +1,38 @@
+{
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "success_rate": 100.0,
+    "results": [
+        {
+            "id": "WF01",
+            "description": "Khoi tao day du cac node",
+            "passed": true
+        },
+        {
+            "id": "WF02",
+            "description": "Duy tri du lieu giua cac node",
+            "passed": true
+        },
+        {
+            "id": "WF03",
+            "description": "Chuyen sang node tiep theo",
+            "passed": true
+        },
+        {
+            "id": "WF04",
+            "description": "Dung quy trinh khi gap loi",
+            "passed": true
+        },
+        {
+            "id": "WF05",
+            "description": "Xu ly loi va ghi lich su thuc thi",
+            "passed": true
+        },
+        {
+            "id": "WF06",
+            "description": "Khong chuyen doi rule khi kiem dinh that bai",
+            "passed": true
+        }
+    ]
+}

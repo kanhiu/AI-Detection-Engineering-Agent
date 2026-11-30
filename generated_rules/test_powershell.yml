@@ -1,0 +1,24 @@
+
+title: Suspicious PowerShell Encoded Command
+id: 8b71a241-f794-45a1-8fe3-c12dd29aa792
+status: experimental
+description: Detects PowerShell execution using encoded command parameters.
+logsource:
+  category: process_creation
+  product: windows
+  service: sysmon
+detection:
+  selection_img:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  selection_cmd:
+    CommandLine|contains:
+      - '-EncodedCommand'
+      - '-enc '
+  condition: selection_img and selection_cmd
+falsepositives:
+  - Legitimate administrative PowerShell scripts
+level: high
+tags:
+  - attack.t1059.001

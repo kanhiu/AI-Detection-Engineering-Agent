@@ -1,0 +1,92 @@
+[
+    {
+        "id": "SYSMON-37054",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:20.3224474+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-Host",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-37056",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:23.0152731+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-Culture",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-36773",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:36.6895101+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEQAZQB0AGUAYwB0AGkAbwBuACAAVABlAHMAdAAgADAAMQAnAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-36763",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:19.1473782+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBIAG8AcwB0AA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-36769",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:29.1274880+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBQAHIAbwBjAGUAcwBzAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-37052",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:17.6034938+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-Location",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-36765",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:21.8110202+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBDAHUAbAB0AHUAcgBlAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-37060",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:28.2474605+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-Process",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-36775",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:39.3299438+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEQAZQB0AGUAYwB0AGkAbwBuACAAVABlAHMAdAAgADAAMgAnAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-37058",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:25.6970291+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-TimeZone",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    }
+]

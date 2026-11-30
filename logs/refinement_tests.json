@@ -1,0 +1,77 @@
+{
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "success_rate": 100.0,
+    "results": [
+        {
+            "id": "AG08",
+            "description": "Tu sua Sigma Rule khong hop le",
+            "passed": true,
+            "details": {
+                "valid_before": false,
+                "valid_after": true,
+                "attempts": 1,
+                "errors_before": [
+                    "Gia tri level khong hop le.",
+                    "Level khong hop le."
+                ],
+                "errors_after": [],
+                "repair_history": [
+                    {
+                        "attempt": 1,
+                        "method": "llm",
+                        "errors_after": [],
+                        "valid": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "AG09",
+            "description": "Cai thien Detection Rule bang LLM",
+            "passed": true,
+            "details": {
+                "before": {
+                    "TP": 5,
+                    "TN": 0,
+                    "FP": 5,
+                    "FN": 0
+                },
+                "after": {
+                    "TP": 5,
+                    "TN": 5,
+                    "FP": 0,
+                    "FN": 0
+                },
+                "attempts": 1,
+                "best_rule_path": "generated_rules\\sigma_20261129_232806_014051_1f01eb8b.yml",
+                "history": [
+                    {
+                        "attempt": 1,
+                        "accepted": true,
+                        "errors_before": 5,
+                        "errors_after": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "AG10",
+            "description": "Kiem soat vong lap va chat luong rule",
+            "passed": true,
+            "details": {
+                "repair_limit": true,
+                "refinement_limit": true,
+                "quality_control": true,
+                "rejected_candidate": {
+                    "attempt": 1,
+                    "accepted": false,
+                    "errors_before": 0,
+                    "errors_after": 5,
+                    "reason": "Rule does not improve detection."
+                }
+            }
+        }
+    ]
+}

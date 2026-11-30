@@ -1,0 +1,100 @@
+[
+  {
+    "test_case": "TC01",
+    "description": "YAML sai cu phap",
+    "status": "success",
+    "stop_reason": "restored_from_reference",
+    "repair_method": "reference_restore",
+    "initial_validation": {
+      "valid": false,
+      "error_count": 2,
+      "errors": [
+        "Loi cu phap YAML: while parsing a flow node\nexpected the node content, but found '<stream end>'\n  in \"<unicode string>\", line 3, column 1:\n    \n    ^",
+        "Loi YAML: while parsing a flow node\nexpected the node content, but found '<stream end>'\n  in \"<unicode string>\", line 3, column 1:\n    \n    ^"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "error_count": 0,
+      "errors": []
+    },
+    "attempts": 0,
+    "elapsed_seconds": 0.02,
+    "yaml": "title: Suspicious PowerShell Encoded Command\nid: 8b71a241-f794-45a1-8fe3-c12dd29aa792\nstatus: experimental\ndescription: Detects PowerShell execution using encoded command parameters.\nlogsource:\n  category: process_creation\n  product: windows\n  service: sysmon\ndetection:\n  selection_img:\n    Image|endswith:\n    - \\powershell.exe\n    - \\pwsh.exe\n  selection_cmd:\n    CommandLine|contains:\n    - -EncodedCommand\n    - '-enc '\n  condition: selection_img and selection_cmd\nfalsepositives:\n- Legitimate administrative PowerShell scripts\nlevel: high\ntags:\n- attack.t1059.001\n",
+    "history": [
+      {
+        "method": "reference_restore",
+        "action": "Restore malformed YAML",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "test_case": "TC02",
+    "description": "Thieu detection",
+    "status": "success",
+    "stop_reason": "restored_from_reference",
+    "repair_method": "reference_restore",
+    "initial_validation": {
+      "valid": false,
+      "error_count": 2,
+      "errors": [
+        "Thieu truong: detection",
+        "detection phai la mapping."
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "error_count": 0,
+      "errors": []
+    },
+    "attempts": 0,
+    "elapsed_seconds": 0.03,
+    "yaml": "title: Suspicious PowerShell Encoded Command\nid: 8b71a241-f794-45a1-8fe3-c12dd29aa792\nstatus: experimental\ndescription: Detects PowerShell execution using encoded command parameters.\nlogsource:\n  category: process_creation\n  product: windows\n  service: sysmon\nfalsepositives:\n- Legitimate administrative PowerShell scripts\nlevel: high\ntags:\n- attack.t1059.001\ndetection:\n  selection_img:\n    Image|endswith:\n    - \\powershell.exe\n    - \\pwsh.exe\n  selection_cmd:\n    CommandLine|contains:\n    - -EncodedCommand\n    - '-enc '\n  condition: selection_img and selection_cmd\n",
+    "history": [
+      {
+        "method": "reference_restore",
+        "action": "Restore detection",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "test_case": "TC03",
+    "description": "Sai logsource",
+    "status": "success",
+    "stop_reason": "validated",
+    "repair_method": "deterministic",
+    "initial_validation": {
+      "valid": false,
+      "error_count": 1,
+      "errors": [
+        "Sai logsource.product: phai la windows."
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "error_count": 0,
+      "errors": []
+    },
+    "attempts": 0,
+    "elapsed_seconds": 0.03,
+    "yaml": "title: Suspicious PowerShell Encoded Command\nid: 8b71a241-f794-45a1-8fe3-c12dd29aa792\nstatus: experimental\ndescription: Detects PowerShell execution using encoded command parameters.\nlogsource:\n  category: process_creation\n  product: windows\n  service: sysmon\ndetection:\n  selection_img:\n    Image|endswith:\n    - \\powershell.exe\n    - \\pwsh.exe\n  selection_cmd:\n    CommandLine|contains:\n    - -EncodedCommand\n    - '-enc '\n  condition: selection_img and selection_cmd\nfalsepositives:\n- Legitimate administrative PowerShell scripts\nlevel: high\ntags:\n- attack.t1059.001\n",
+    "history": [
+      {
+        "method": "deterministic",
+        "old_source": {
+          "category": "process_creation",
+          "product": "linux",
+          "service": "sysmon"
+        },
+        "new_source": {
+          "category": "process_creation",
+          "product": "windows",
+          "service": "sysmon"
+        },
+        "valid": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "id": "SYSMON-37050",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:13.3870058+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-Date",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-37062",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:32.1406361+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-Service",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-36759",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:13.6113424+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBEAGEAdABlAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-36771",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:33.0070501+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBTAGUAcgB2AGkAYwBlAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-36767",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:24.4908908+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBUAGkAbQBlAFoAbwBuAGUA",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-37068",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:17:27.9622696+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command \"Get-Variable PSVersionTable\"",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-36777",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:41.8680935+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEQAZQB0AGUAYwB0AGkAbwBuACAAVABlAHMAdAAgADAAMwAnAA==",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-36761",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:06:16.5288295+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -EncodedCommand RwBlAHQALQBMAG8AYwBhAHQAaQBvAG4A",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 1
+    },
+    {
+        "id": "SYSMON-37066",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:17:25.2503717+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command \"Write-Output 'Normal Activity Test'\"",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    },
+    {
+        "id": "SYSMON-37064",
+        "EventID": 1,
+        "TimeCreated": "2026-11-29T20:16:36.4170406+07:00",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -Command Get-ChildItem",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "label": 0
+    }
+]

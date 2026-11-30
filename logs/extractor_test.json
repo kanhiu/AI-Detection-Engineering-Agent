@@ -1,0 +1,23 @@
+{
+    "request": "Phat hien PowerShell thuc thi lenh ma hoa Base64 bang EncodedCommand, ky thuat T1059.001, su dung Sysmon Event ID 1 tren Windows, sinh Sigma Rule cho Wazuh.",
+    "extracted_data": {
+        "behavior": "thực thi lệnh mã hóa Base64 bằng EncodedCommand",
+        "technique_id": "T1059.001",
+        "product": "windows",
+        "category": "process_creation",
+        "service": "sysmon",
+        "event_id": 1,
+        "target": "wazuh"
+    },
+    "checks": {
+        "behavior": true,
+        "technique_id": true,
+        "product": true,
+        "category": true,
+        "service": true,
+        "event_id": true,
+        "target": true
+    },
+    "elapsed_seconds": 19.63,
+    "passed": true
+}

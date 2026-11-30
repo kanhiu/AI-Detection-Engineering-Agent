@@ -1,0 +1,30 @@
+[
+    {
+        "id": "TC01",
+        "request": "Truy xuat tri thuc ve hanh vi PowerShell EncodedCommand va ky thuat T1059.001. Chi truy xuat tri thuc, khong sinh rule.",
+        "expected_tool": "retrieve_knowledge",
+        "called_tools": [
+            "retrieve_knowledge"
+        ],
+        "completed_tools": [
+            "retrieve_knowledge"
+        ],
+        "errors": [],
+        "elapsed_seconds": 224.46,
+        "passed": true
+    },
+    {
+        "id": "TC02",
+        "request": "Tra cuu cac Sigma Rule tham chieu da co cho ky thuat T1059.001. Chi tra cuu rule, khong sinh rule moi.",
+        "expected_tool": "inspect_existing_rules",
+        "called_tools": [
+            "inspect_existing_rules"
+        ],
+        "completed_tools": [
+            "inspect_existing_rules"
+        ],
+        "errors": [],
+        "elapsed_seconds": 164.17,
+        "passed": true
+    }
+]

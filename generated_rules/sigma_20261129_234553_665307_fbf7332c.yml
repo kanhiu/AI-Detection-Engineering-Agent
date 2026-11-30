@@ -1,0 +1,18 @@
+title: Suspicious Encoded PowerShell Command Line
+id: ca2092a1-c273-4878-9b4b-0d60115bf5ea
+status: experimental
+description: Detects suspicious PowerShell process starts with base64 encoded commands (e.g. Emotet)
+level: high
+logsource:
+  category: process_creation
+  product: windows
+  service: sysmon
+detection:
+  selection_img:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  selection_cli_enc:
+    CommandLine|contains:
+      - '-EncodedCommand'
+  condition: selection_img and selection_cli_enc

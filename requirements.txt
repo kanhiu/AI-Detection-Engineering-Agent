@@ -1,0 +1,19 @@
+# AI Agent and Workflow
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-ollama==1.2.0
+langgraph==1.2.24
+
+# Retrieval-Augmented Generation
+chromadb==1.5.9
+
+# Detection Engineering
+pysigma==2.1.2
+PyYAML==6.0.4
+
+# Data Validation and HTTP
+pydantic==2.14.4
+requests==2.34.2
+
+# Testing
+pytest==9.2.0
