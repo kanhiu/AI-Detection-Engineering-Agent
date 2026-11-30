@@ -1,0 +1,43 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Backup and legacy files
+*.bak
+agent/workflow_v1.py
+main_v1.py
+
+# Vector database
+vector_db/
+
+# Intermediate generated rules
+generated_rules/sigma_*.yml
+!generated_rules/sigma_20261129_234553_665307_fbf7332c.yml
+
+# Converter test outputs
+generated_rules/converter_tests/
+generated_rules/wazuh/test_converter_*.xml
+generated_rules/wazuh/test_agent.xml
+
+# Operating system
+Thumbs.db
+.DS_Store
+# External knowledge base
+knowledge_base/
