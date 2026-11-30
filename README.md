@@ -27,23 +27,27 @@ The system generates, validates, tests, and refines Sigma rules before convertin
 
 ```mermaid
 flowchart TD
-    A[Detection Request] --> B[Extractor]
-    B --> C[RAG Retrieval]
-    K[(Knowledge Base)] --> C
-    C --> D[Rule Generator]
-    D --> E[Validator]
-    E -->|Invalid| F[Self-Repair]
-    F --> E
-    E -->|Valid| G[Detection Tester]
-    G -->|Improvement Required| H[Self-Refinement]
-    H --> E
-    G -->|Passed| I[Wazuh Converter]
-    I --> J[XML Validator]
-    J --> L[Human Approval]
-    L -->|Approved| M[Manual Wazuh Deployment]
+    A[Detection Request] --> B
+
+    subgraph Agent["AI Detection Engineering Agent — LangChain & LangGraph"]
+        B[Extractor] --> C[RAG Retrieval & Rule Inspection]
+        K[(Knowledge Base)] --> C
+        C --> D[Sigma Rule Generator]
+        D --> E[Validator]
+        E -->|Invalid| F[Self-Repair]
+        F --> E
+        E -->|Valid| G[Detection Tester]
+        T[(Development Dataset)] --> G
+        G -->|FP / FN| H[Self-Refinement]
+        H -->|Validate & Retest| G
+        G -->|Passed| I[Wazuh Converter & Validator]
+    end
+
+    I --> J{Human Approval}
+    J -->|Approved| L[Manual Wazuh Deployment]
+    J --> M[Execution Report]
 ```
 
-*Simplified workflow; failure and rejection paths are omitted.*
 
 **Technology Stack:** Python, LangChain, LangGraph, Qwen3.5:4b, Ollama, ChromaDB, nomic-embed-text, pySigma, Wazuh, Sysmon, Atomic Red Team.
 
